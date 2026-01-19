@@ -1,0 +1,26 @@
+.base-node label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  color: #374151;
+}
+.base-node input,
+.base-node select {
+  width: 100%;
+  padding: 4px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.node-input { --node-color: #10b981; }
+.node-output { --node-color: #f59e0b; }
+.node-llm { --node-color: #8b5cf6; }
+.node-text { --node-color: #ef44e6; }
+.node-math{--node-color:#10b981;}
+.node-vector { --node-color: #ef44e6; }
+.node-condition { --node-color: #f59e0b;}
+.node-delay { --node-color: #8b5cf6;}
+.node-merge { --node-color: #7b7a7e;}
+
+
